@@ -1,0 +1,93 @@
+relationship bc2adabe-e78b-4394-ac73-da3f037e0368
+	fromColumn: Goals.'Created time'
+	toColumn: LocalDateTable_d2591b0e-5efd-439e-ba4b-d4589b85e390.Date
+
+relationship 87f3f3d3-2e7c-44a2-9e74-77894d720c1e
+	fromColumn: Goals.'Last modified time'
+	toColumn: LocalDateTable_7512a05b-ee95-4913-89d6-554a46cb6b97.Date
+
+relationship f133cc29-539e-4f9f-9d17-96fe11cd1b5f
+	fromColumn: Goals.'Start date'
+	toColumn: LocalDateTable_b647c542-0ad5-4e38-9062-dd7f8e15d483.Date
+
+relationship aeae0b45-507d-4433-980c-0db3d216461b
+	fromColumn: Goals.'Completion date'
+	toColumn: LocalDateTable_adb8e9ed-be80-47e1-bec9-4c58d07fbcdf.Date
+
+relationship 76213902-d097-4446-90ef-2bfb76146344
+	fromColumn: Goals.'Scorecard Id'
+	toColumn: Scorecard.Id
+
+relationship 4dd538ed-686b-4562-8b38-4774287cd593
+	fromColumn: Goals.'Cycle period'
+	toColumn: LocalDateTable_e4d627c5-494b-424e-971c-e2f73cc4d968.Date
+
+relationship 41fc1e3b-8dbb-48ce-ba5e-9cf34bd93f06
+	fromColumn: Goals.'Value timestamp'
+	toColumn: LocalDateTable_4d72c84e-e4d7-4f0f-9aec-5ce45820053b.Date
+
+relationship d517f6f1-bd94-4d23-9e70-80ee9609ecfc
+	fromColumn: Scorecard.'Created time'
+	toColumn: LocalDateTable_f59f1d93-becd-409c-adec-ce0c7d149118.Date
+
+relationship f5b3d641-1886-489f-8f6b-5f0af435f327
+	fromColumn: Scorecard.'Last modified time'
+	toColumn: LocalDateTable_36eb2010-bc96-4377-bc86-d1c6b1678de1.Date
+
+relationship 44c37ab6-8250-4fd4-a9de-806e1a2c9f24
+	fromColumn: Values.Timestamp
+	toColumn: LocalDateTable_9194a691-6a91-4b09-879b-f23f3ceedb65.Date
+
+relationship 7489c8d9-d0fb-42ee-8c14-3f1a8cca75ac
+	fromColumn: Values.'Created time'
+	toColumn: LocalDateTable_a53958a4-9dc1-41d7-bf15-b9ee6c735015.Date
+
+relationship cef41d30-af63-44b2-8d10-2f5cbf217d88
+	fromColumn: Values.'Last modified time'
+	toColumn: LocalDateTable_9c2f2ae7-0887-41bc-be2d-f8f2ab655fe1.Date
+
+relationship 3b126545-fb2f-4824-93d8-11e62ce95e7d
+	fromColumn: Values.'Goal Id'
+	toColumn: Goals.Id
+
+relationship bd6d25ce-cf74-41ae-afbd-ce2bbb2cbf7b
+	isActive: false
+	fromColumn: Values.'Scorecard Id'
+	toColumn: Scorecard.Id
+
+relationship cfdd8f09-1a43-4749-bc5f-c637d3df8678
+	crossFilteringBehavior: bothDirections
+	fromColumn: Values.Status
+	toColumn: Statuses.Id
+
+relationship b5b04bf0-8ec5-4c47-82c6-7b316ff18783
+	fromColumn: Notes.'Value timestamp'
+	toColumn: LocalDateTable_62862bfd-c921-4def-9aec-f04f8f62d51d.Date
+
+relationship 0926906f-84b2-40e6-8828-efb87b4a538c
+	fromColumn: Notes.'Last modified time'
+	toColumn: LocalDateTable_7f1a3cdb-31c8-44b7-8c7f-39ab12feafdc.Date
+
+relationship 606f93c4-e7d2-4b96-b931-1d974b73ca3d
+	fromColumn: Notes.'Created time'
+	toColumn: LocalDateTable_fd229c0a-ecf6-401c-8315-dcb9e546b523.Date
+
+relationship d690c31d-e6f2-4847-aaec-131b76ee8c20
+	isActive: false
+	fromColumn: Notes.'Scorecard Id'
+	toColumn: Scorecard.Id
+
+relationship d1e6fd14-b93b-44b7-8ed5-fea4862f1ce2
+	isActive: false
+	fromColumn: Notes.'Goal Id'
+	toColumn: Goals.Id
+
+relationship 0be6a2d3-f5b1-442e-9828-cf5883594462
+	fromColumn: Notes.'Value Id'
+	toColumn: Values.Id
+
+relationship d4e78853-8f80-c59b-87a3-cb78f8d8ea6e
+	securityFilteringBehavior: none
+	fromColumn: Scorecard.'Created time'
+	toColumn: Sheet1.Column1
+

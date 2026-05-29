@@ -1,0 +1,51 @@
+table Statuses
+	lineageTag: 9705a3e8-aef7-41e0-b096-0a5c8410181f
+	sourceLineageTag: 4a0bd853-8840-407e-a755-d5b676343f0b
+
+	column Id
+		dataType: string
+		isNullable: false
+		lineageTag: 61e3bbc8-17f2-4a6b-8172-80db3d265c7b
+		sourceLineageTag: 23fc0fbe-4d46-4125-831b-880e4fa6ed47
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = User
+
+	column 'Display Name'
+		dataType: string
+		lineageTag: 07514ab8-db77-42c4-960d-17b3938102c4
+		sourceLineageTag: 8e6d5fd1-99a3-46ba-a2fc-f55740b11bb7
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Display Name
+
+		annotation SummarizationSetBy = User
+
+	column Color
+		dataType: string
+		lineageTag: bb682342-4019-438a-9c36-504a1bae1e3d
+		sourceLineageTag: 21685e3b-ff0a-4825-9625-32081e77e991
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Color
+
+		annotation SummarizationSetBy = User
+
+	column Historical
+		dataType: string
+		lineageTag: eb5ff9b7-ad5c-4735-bfb2-f392a8870f7e
+		sourceLineageTag: 092f4eca-c260-4f0d-b93c-64480a380278
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Historical
+
+		annotation SummarizationSetBy = User
+
+	partition Statuses = entity
+		mode: directQuery
+		source
+			entityName: Statuses
+			expressionSource: 'DirectQuery to AS - Untitled Scorecard'
+

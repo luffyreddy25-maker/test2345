@@ -1,0 +1,31 @@
+table Sheet1
+	lineageTag: debb028b-2abb-4b50-af12-97fa03dd236d
+
+	column Column1
+		dataType: string
+		lineageTag: 8487e571-c747-4d18-83f2-8100076d94bb
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column2
+		dataType: string
+		lineageTag: 5b525ba6-54f7-4c3e-8212-2b67fae30faa
+		summarizeBy: none
+		sourceColumn: Column2
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Sheet1 = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\v-parkumari\Downloads\mysheet.xlsx"), null, true),
+				    Sheet1_Sheet = Source{[Item="Sheet1",Kind="Sheet"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(Sheet1_Sheet,{{"Column1", type text}, {"Column2", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,120 @@
+table LocalDateTable_fd229c0a-ecf6-401c-8315-dcb9e546b523
+	showAsVariationsOnly
+	lineageTag: 541900cc-89a3-440f-9f7f-c27d593fcd4f
+	sourceLineageTag: 8ae26600-1556-4f8d-86e2-c220825aad97
+
+	column Date
+		dataType: dateTime
+		isHidden
+		isNullable: false
+		formatString: General Date
+		lineageTag: f9fb5d88-9c9c-4646-b58f-bafcbdc6eb6f
+		sourceLineageTag: 64662382-953a-4fc8-8221-7ecd67afc72d
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column Year
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d915b206-2d02-4655-bdc3-21ac527a5934
+		sourceLineageTag: cc44527b-b2cf-4419-a3c6-46c4522680a0
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column MonthNo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2fce074d-0ea8-444d-9ce3-b0181a6a9f9b
+		sourceLineageTag: 84f3b658-eac3-4f32-a406-5ef166c62de7
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: MonthNo
+
+		annotation SummarizationSetBy = User
+
+	column Month
+		dataType: string
+		isHidden
+		lineageTag: 365684bf-85fd-46c9-b1ab-71cea109be5f
+		sourceLineageTag: 6ee37452-a03e-4d33-a7d0-b33f94920afb
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: MonthNo
+
+		annotation SummarizationSetBy = User
+
+	column QuarterNo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f4b2ad01-6a6a-453a-9bd5-5a34863c39bd
+		sourceLineageTag: 7d1559a6-2855-4a3d-b783-a035289efd78
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: QuarterNo
+
+		annotation SummarizationSetBy = User
+
+	column Quarter
+		dataType: string
+		isHidden
+		lineageTag: 92208831-ad40-4b7d-8b07-3a41602cd2f8
+		sourceLineageTag: 6b75bad6-58e7-48ac-9f9b-59c65113699e
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Quarter
+		sortByColumn: QuarterNo
+
+		annotation SummarizationSetBy = User
+
+	column Day
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0b6d84f3-63ce-483d-922b-8d2e4556cd3c
+		sourceLineageTag: 0a26f053-3ca2-4df2-b523-9f0aa86bac98
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Day
+
+		annotation SummarizationSetBy = User
+
+	hierarchy 'Date Hierarchy'
+		lineageTag: 13d08b0c-e7df-4224-8b45-c574313255da
+		sourceLineageTag: cca84945-2b6e-40d9-931c-211c9f268352
+
+		level Year
+			lineageTag: dab5ed5b-6012-4830-995f-fb0f9b651314
+			sourceLineageTag: d7d4aee9-19ba-41e6-a1bc-f39e74dbc819
+			column: Year
+
+		level Quarter
+			lineageTag: c0593006-aa57-456f-9439-414565de3bbf
+			sourceLineageTag: 6e632960-ce3b-4785-9fdc-10cd0c8b50ca
+			column: Quarter
+
+		level Month
+			lineageTag: ad81fd82-466a-43bc-9f2e-890b6270d3f7
+			sourceLineageTag: f9681ddc-0d3b-4fdc-bda4-f7db9d342ee7
+			column: Month
+
+		level Day
+			lineageTag: 6f1d9649-14d0-4340-81d3-dbd23efa6724
+			sourceLineageTag: 5dc3c302-06b7-48bd-94ea-17efda274dcf
+			column: Day
+
+	partition LocalDateTable_fd229c0a-ecf6-401c-8315-dcb9e546b523 = entity
+		mode: directQuery
+		source
+			entityName: LocalDateTable_fd229c0a-ecf6-401c-8315-dcb9e546b523
+			expressionSource: 'DirectQuery to AS - Untitled Scorecard'
+

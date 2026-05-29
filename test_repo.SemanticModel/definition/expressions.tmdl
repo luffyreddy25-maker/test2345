@@ -1,0 +1,11 @@
+expression 'DirectQuery to AS - Untitled Scorecard' =
+		let
+		    Source = AnalysisServices.Database("powerbi://api.powerbi.com/v1.0/myorg/Parul_space", "Untitled Scorecard"),
+		    Cubes = Table.Combine(Source[Data]),
+		    Cube = Cubes{[Id="Model", Kind="Cube"]}[Data]
+		in
+		    Cube
+	lineageTag: 3f81634a-822f-47a5-a7c8-6641901dbbde
+
+	annotation PBI_IncludeFutureArtifacts = True
+

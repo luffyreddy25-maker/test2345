@@ -1,0 +1,38 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DirectQuery to AS - Untitled Scorecard","Sheet1"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.141.1754.0 (25.03)+e4409ed908ce97a5e9747f7dc48da475cf1c71a2
+
+ref table Goals
+ref table LocalDateTable_d2591b0e-5efd-439e-ba4b-d4589b85e390
+ref table LocalDateTable_7512a05b-ee95-4913-89d6-554a46cb6b97
+ref table LocalDateTable_b647c542-0ad5-4e38-9062-dd7f8e15d483
+ref table LocalDateTable_adb8e9ed-be80-47e1-bec9-4c58d07fbcdf
+ref table Scorecard
+ref table LocalDateTable_f59f1d93-becd-409c-adec-ce0c7d149118
+ref table LocalDateTable_36eb2010-bc96-4377-bc86-d1c6b1678de1
+ref table Values
+ref table LocalDateTable_9194a691-6a91-4b09-879b-f23f3ceedb65
+ref table LocalDateTable_a53958a4-9dc1-41d7-bf15-b9ee6c735015
+ref table LocalDateTable_9c2f2ae7-0887-41bc-be2d-f8f2ab655fe1
+ref table Notes
+ref table LocalDateTable_62862bfd-c921-4def-9aec-f04f8f62d51d
+ref table LocalDateTable_7f1a3cdb-31c8-44b7-8c7f-39ab12feafdc
+ref table LocalDateTable_fd229c0a-ecf6-401c-8315-dcb9e546b523
+ref table LocalDateTable_e4d627c5-494b-424e-971c-e2f73cc4d968
+ref table Statuses
+ref table LocalDateTable_4d72c84e-e4d7-4f0f-9aec-5ce45820053b
+ref table Sheet1
+ref table DateTableTemplate_aae3b0c5-342a-484d-831e-b871e277de43
+
+ref cultureInfo en-US
+
